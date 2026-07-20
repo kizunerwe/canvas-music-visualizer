@@ -1,0 +1,28 @@
+{
+  "name": "canvas-music-visualizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Canvas music visualizer built with TypeScript, Vite, Playwright, and FFmpeg.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "analyze": "node scripts/analyze-audio.mjs",
+    "preview": "node scripts/render-preview.mjs",
+    "frame": "node scripts/render-frame.mjs",
+    "render:final": "node scripts/render-final.mjs",
+    "monitor:system": "node scripts/system-monitor.mjs"
+  },
+  "dependencies": {
+    "vite": "^7.0.0",
+    "typescript": "^5.8.0",
+    "playwright": "^1.54.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "vitest": "^3.2.0"
+  }
+}
